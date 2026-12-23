@@ -7,6 +7,7 @@ from . import phpconfig
 SAMPLE_MAC = '00:00:00:00:00:00'
 SLEEP_COMMANDS = ('suspend', 'hibernate', 'logoff', 'poweroff', 'forcepoweroff', 'lock', 'reboot')
 SLEEP_UTILITY_URL = 'https://www.jeremyblum.com/wp-content/uploads/2013/07/SleepOnLan.zip'
+LINUX_SLEEP_URL = 'https://github.com/sciguy14/Remote-Wake-Sleep-On-LAN-Server/wiki/Sleeping-a-Linux-Computer'
 DEFAULTS = {'MAX_PINGS': 15, 'SLEEP_TIME': 5, 'COMPUTER_SLEEP_CMD_PORT': 7760, 'COMPUTER_SLEEP_CMD': 'suspend'}
 
 LIST_QUERY = 'What would you like to do with this list?'
@@ -135,8 +136,9 @@ def ask_computers(ui, existing):
 def ask_advanced(ui, current):
     """Sleep command, sleep port and ping timing. Returns {} when the user leaves them alone."""
     ui.explain('Sleep and timing settings', [
-        'Waking needs nothing installed on your computers. Putting a Windows computer to sleep from RWSOLS needs the small '
-        'SleepOnLan utility running on it (%s); without it, the sleep button does nothing.' % SLEEP_UTILITY_URL,
+        'Waking needs nothing installed on your computers. Putting one to sleep from RWSOLS needs a small listener '
+        'running on it; without it, the sleep button does nothing. Windows: the SleepOnLan utility (%s). '
+        'Linux: see %s.' % (SLEEP_UTILITY_URL, LINUX_SLEEP_URL),
         'Current settings: the sleep button sends "%s" to port %d. After waking or sleeping a computer, RWSOLS pings it up '
         'to %d times, %d seconds apart, to see whether it worked.'
         % (current['COMPUTER_SLEEP_CMD'], current['COMPUTER_SLEEP_CMD_PORT'], current['MAX_PINGS'], current['SLEEP_TIME'])])
@@ -147,7 +149,7 @@ def ask_advanced(ui, current):
     _, cmd = ui.choose('What should the sleep button do to the computer?', cmds, dflt)
     return {
         'COMPUTER_SLEEP_CMD': cmd,
-        'COMPUTER_SLEEP_CMD_PORT': ui.ask('Port the SleepOnLan utility listens on', str(current['COMPUTER_SLEEP_CMD_PORT']),
+        'COMPUTER_SLEEP_CMD_PORT': ui.ask('Port the sleep listener on your computers uses', str(current['COMPUTER_SLEEP_CMD_PORT']),
                                           validator=_int_between(1, 65535)),
         'MAX_PINGS': ui.ask('How many times to ping a computer before giving up', str(current['MAX_PINGS']),
                             validator=_int_between(1, 200)),

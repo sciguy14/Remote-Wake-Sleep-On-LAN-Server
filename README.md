@@ -1,13 +1,13 @@
 REMOTE WAKE/SLEEP-ON-LAN SERVER *(RWSOLS)*
 ==========================================
-The Remote Wake/Sleep-on-LAN Server (RWSOLS) is a simple webapp that runs on your Raspberry Pi to turn it into a remotely accessible Wake/Sleep-On-LAN Server. This is very useful when you have a high-powered machine that you don't want to keep on all the time, but that you want to keep remotely accessible for Remote Desktop, SSH, FTP, etc. Wake-On-LAN packets cannot be forwarded through a router, so to wake up a remote machine behind a router, you need to have something on its local network to wake it up. That's where RWSOLS comes in. RWSOLS can control an unlimited number of remote machines on its local network, and is capable of waking them up (any OS) or putting them to sleep (only Windows remote machines). It can be configured to use signed or unsigned SSL encryption or it can be run over traditional HTTP.
+The Remote Wake/Sleep-on-LAN Server (RWSOLS) is a simple webapp that runs on your Raspberry Pi to turn it into a remotely accessible Wake/Sleep-On-LAN Server. This is very useful when you have a high-powered machine that you don't want to keep on all the time, but that you want to keep remotely accessible for Remote Desktop, SSH, FTP, etc. Wake-On-LAN packets cannot be forwarded through a router, so to wake up a remote machine behind a router, you need to have something on its local network to wake it up. That's where RWSOLS comes in. RWSOLS can control an unlimited number of remote machines on its local network, and is capable of waking them up (any OS) or putting them to sleep (Windows and Linux, with a small listener installed on them). It can be configured to use signed or unsigned SSL encryption or it can be run over traditional HTTP.
 
 ![The web interface: pick a computer, enter your passphrase, wake it or put it to sleep](docs/images/web_ui.png)
 
 
 What you get
 ------------
-- **Wake and sleep from anywhere.** A small web page, served by your Pi, that wakes any computer on your network and puts Windows computers to sleep. It works well on a phone.
+- **Wake and sleep from anywhere.** A small web page, served by your Pi, that wakes any computer on your network and puts Windows and Linux computers to sleep. It works well on a phone.
 - **Guided setup.** One script installs everything and asks its questions one decision at a time. No config file to edit by hand.
 - **Three ways to reach it**, chosen during setup and changeable later:
   - **Home only.** Nothing is exposed to the internet.
@@ -54,6 +54,7 @@ Everything is in the [wiki](https://github.com/sciguy14/Remote-Wake-Sleep-On-LAN
 - [Installation (v4)](https://github.com/sciguy14/Remote-Wake-Sleep-On-LAN-Server/wiki/Installation-(v4)): the full walkthrough, changing things later, and upgrading from v3.
 - [Remote Access with Cloudflare Tunnel](https://github.com/sciguy14/Remote-Wake-Sleep-On-LAN-Server/wiki/Remote-Access-with-Cloudflare-Tunnel): how the tunnel works, the API token, certificates, and moving over from port forwarding.
 - [Adding Cloudflare Access](https://github.com/sciguy14/Remote-Wake-Sleep-On-LAN-Server/wiki/Adding-Cloudflare-Access-(optional)).
+- [Sleeping a Linux Computer](https://github.com/sciguy14/Remote-Wake-Sleep-On-LAN-Server/wiki/Sleeping-a-Linux-Computer): what to install so that the sleep button works with Linux.
 - [Security](https://github.com/sciguy14/Remote-Wake-Sleep-On-LAN-Server/wiki/Security) and the [Configuration Reference](https://github.com/sciguy14/Remote-Wake-Sleep-On-LAN-Server/wiki/Configuration-Reference) for every `config.php` setting.
 - [How it Works](https://github.com/sciguy14/Remote-Wake-Sleep-On-LAN-Server/wiki/How-it-Works), [Terminology](https://github.com/sciguy14/Remote-Wake-Sleep-On-LAN-Server/wiki/Terminology), and [Notes and FAQs](https://github.com/sciguy14/Remote-Wake-Sleep-On-LAN-Server/wiki/Notes-and-FAQs).
 

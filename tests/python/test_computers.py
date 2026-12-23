@@ -125,7 +125,7 @@ class ComputersTests(unittest.TestCase):
         result, text = self.run_with([
             (computers.ADVANCED_QUERY, True),
             ('What should the sleep button do', computers.SLEEP_COMMANDS.index('hibernate') + 1),
-            ('Port the SleepOnLan utility', ['0', '7761']),
+            ('Port the sleep listener', ['0', '7761']),
             ('How many times to ping', '20'),
             ('Seconds to wait between pings', '3'),
         ])

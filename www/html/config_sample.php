@@ -41,12 +41,13 @@ $COMPUTER_MAC = array("00:00:00:00:00:00","00:00:00:00:00:00");
 // This is the LOCAL IP address of the computer you are trying to wake.  Use a reserved DHCP through your router's administration interface to ensure it doesn't change.
 $COMPUTER_LOCAL_IP = array("192.168.0.1","192.168.0.2");
 
-// This is the Port being used by the Windows SleepOnLan Utility to initiate a Sleep State
-// Download Link: https://www.jeremyblum.com/wp-content/uploads/2013/07/SleepOnLan.zip
+// This is the port the sleep listener on your computers uses. All computers share it.
+// Windows: the SleepOnLan utility, https://www.jeremyblum.com/wp-content/uploads/2013/07/SleepOnLan.zip
+// Linux: see https://github.com/sciguy14/Remote-Wake-Sleep-On-LAN-Server/wiki/Sleeping-a-Linux-Computer
 $COMPUTER_SLEEP_CMD_PORT = 7760;
 
-// Command to be issued by the windows sleeponlan utility
-// options are suspend, hibernate, logoff, poweroff, forcepoweroff, lock, reboot
+// Command to send to the sleep listener. All computers share it.
+// Options for the Windows utility are suspend, hibernate, logoff, poweroff, forcepoweroff, lock, reboot. A Linux computer accepts only what you configured on it.
 // You can create a windows scheduled task that starts sleeponlan.exe on boot with following startup parameters /auto /port=7760
 $COMPUTER_SLEEP_CMD = "suspend";
 
