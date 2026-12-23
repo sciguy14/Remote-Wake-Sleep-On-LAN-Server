@@ -135,8 +135,9 @@ def ask_computers(ui, existing):
 def ask_advanced(ui, current):
     """Sleep command, sleep port and ping timing. Returns {} when the user leaves them alone."""
     ui.explain('Sleep and timing settings', [
-        'Waking needs nothing installed on your computers. Putting a Windows computer to sleep from RWSOLS needs the small '
-        'SleepOnLan utility running on it (%s); without it, the sleep button does nothing.' % SLEEP_UTILITY_URL,
+        'Waking needs nothing installed on your computers. Putting one to sleep from RWSOLS needs a small listener '
+        'running on it; without it, the sleep button does nothing. Windows: the SleepOnLan utility (%s). '
+        'Linux: see docs/sleep-on-lan-linux.md.' % SLEEP_UTILITY_URL,
         'Current settings: the sleep button sends "%s" to port %d. After waking or sleeping a computer, RWSOLS pings it up '
         'to %d times, %d seconds apart, to see whether it worked.'
         % (current['COMPUTER_SLEEP_CMD'], current['COMPUTER_SLEEP_CMD_PORT'], current['MAX_PINGS'], current['SLEEP_TIME'])])
@@ -147,7 +148,7 @@ def ask_advanced(ui, current):
     _, cmd = ui.choose('What should the sleep button do to the computer?', cmds, dflt)
     return {
         'COMPUTER_SLEEP_CMD': cmd,
-        'COMPUTER_SLEEP_CMD_PORT': ui.ask('Port the SleepOnLan utility listens on', str(current['COMPUTER_SLEEP_CMD_PORT']),
+        'COMPUTER_SLEEP_CMD_PORT': ui.ask('Port the sleep listener on your computers uses', str(current['COMPUTER_SLEEP_CMD_PORT']),
                                           validator=_int_between(1, 65535)),
         'MAX_PINGS': ui.ask('How many times to ping a computer before giving up', str(current['MAX_PINGS']),
                             validator=_int_between(1, 200)),

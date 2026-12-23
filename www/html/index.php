@@ -79,7 +79,7 @@ else
     <title>Remote Wake/Sleep-On-LAN</title>
     <meta http-equiv="Content-Type" content="text/html;charset=utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="A utility for remotely waking/sleeping a Windows computer via a Raspberry Pi">
+    <meta name="description" content="A utility for remotely waking/sleeping computers via a Raspberry Pi">
     <meta name="author" content="Jeremy Blum">
 
     <!-- Le styles -->
