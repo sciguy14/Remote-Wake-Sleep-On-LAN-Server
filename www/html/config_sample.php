@@ -43,7 +43,7 @@ $COMPUTER_LOCAL_IP = array("192.168.0.1","192.168.0.2");
 
 // This is the port the sleep listener on your computers uses. All computers share it.
 // Windows: the SleepOnLan utility, https://www.jeremyblum.com/wp-content/uploads/2013/07/SleepOnLan.zip
-// Linux: see docs/sleep-on-lan-linux.md in the RWSOLS repository
+// Linux: see https://github.com/sciguy14/Remote-Wake-Sleep-On-LAN-Server/wiki/Sleeping-a-Linux-Computer
 $COMPUTER_SLEEP_CMD_PORT = 7760;
 
 // Command to send to the sleep listener. All computers share it.

@@ -6,7 +6,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ## [Unreleased]
 
 ### Added
-- Guide for putting Linux computers to sleep (`docs/sleep-on-lan-linux.md`), using the existing Sleep-On-LAN listener by SR-G. The sleep request itself is unchanged. The README, setup script and `config_sample.php` no longer say that only Windows computers can be put to sleep.
+- Wiki page: Sleeping a Linux Computer, using the existing Sleep-On-LAN listener by SR-G. The sleep request itself is unchanged. The README, setup script and `config_sample.php` no longer say that only Windows computers can be put to sleep.
 
 ## [4.0.0] - 2026-11-13
 

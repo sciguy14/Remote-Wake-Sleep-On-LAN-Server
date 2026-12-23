@@ -54,10 +54,9 @@ Everything is in the [wiki](https://github.com/sciguy14/Remote-Wake-Sleep-On-LAN
 - [Installation (v4)](https://github.com/sciguy14/Remote-Wake-Sleep-On-LAN-Server/wiki/Installation-(v4)): the full walkthrough, changing things later, and upgrading from v3.
 - [Remote Access with Cloudflare Tunnel](https://github.com/sciguy14/Remote-Wake-Sleep-On-LAN-Server/wiki/Remote-Access-with-Cloudflare-Tunnel): how the tunnel works, the API token, certificates, and moving over from port forwarding.
 - [Adding Cloudflare Access](https://github.com/sciguy14/Remote-Wake-Sleep-On-LAN-Server/wiki/Adding-Cloudflare-Access-(optional)).
+- [Sleeping a Linux Computer](https://github.com/sciguy14/Remote-Wake-Sleep-On-LAN-Server/wiki/Sleeping-a-Linux-Computer): what to install so that the sleep button works with Linux.
 - [Security](https://github.com/sciguy14/Remote-Wake-Sleep-On-LAN-Server/wiki/Security) and the [Configuration Reference](https://github.com/sciguy14/Remote-Wake-Sleep-On-LAN-Server/wiki/Configuration-Reference) for every `config.php` setting.
 - [How it Works](https://github.com/sciguy14/Remote-Wake-Sleep-On-LAN-Server/wiki/How-it-Works), [Terminology](https://github.com/sciguy14/Remote-Wake-Sleep-On-LAN-Server/wiki/Terminology), and [Notes and FAQs](https://github.com/sciguy14/Remote-Wake-Sleep-On-LAN-Server/wiki/Notes-and-FAQs).
-
-To use the sleep button with a Linux computer, follow [Putting a Linux computer to sleep](docs/sleep-on-lan-linux.md).
 
 What changed in each version is in the [changelog](CHANGELOG.md). For background, see [my blog post about RWSOLS](https://www.jeremyblum.com/2013/07/14/rpi-wol-server/).
 
